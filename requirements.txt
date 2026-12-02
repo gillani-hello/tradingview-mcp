@@ -1,0 +1,6 @@
+mcp>=1.0.0
+tradingview-ta>=3.3.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+# tvDatafeed is not on PyPI — install from GitHub:
+# pip install git+https://github.com/StreamAlpha/tvdatafeed.git

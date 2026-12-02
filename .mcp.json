@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tradingview": {
+      "command": "/Users/syedmuhammadalihassangillani/Desktop/TradingView_MCP/.venv/bin/python3",
+      "args": ["/Users/syedmuhammadalihassangillani/Desktop/TradingView_MCP/server.py"]
+    }
+  }
+}
